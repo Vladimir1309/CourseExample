@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\10230902\\source\\repos\\Course\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|c:\\users\\10230902\\source\\repos\\course\\course\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|solutionrelative:course\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|c:\\users\\10230902\\source\\repos\\course\\course\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|solutionrelative:course\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|c:\\users\\10230902\\source\\repos\\course\\course\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|solutionrelative:course\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|c:\\users\\10230902\\source\\repos\\course\\course\\course.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|solutionrelative:course\\course.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|c:\\users\\10230902\\source\\repos\\course\\course\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{50A2B6C4-E322-4A0E-975A-C55CF602AA64}|Course\\Course.csproj|solutionrelative:course\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Course\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\AssemblyInfo.cs",
+              "RelativeToolTip": "Course\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:23:45.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Course",
+              "DocumentMoniker": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\Course.csproj",
+              "RelativeDocumentMoniker": "Course\\Course.csproj",
+              "ToolTip": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\Course.csproj",
+              "RelativeToolTip": "Course\\Course.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T06:57:13.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Course\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\MainWindow.xaml",
+              "RelativeToolTip": "Course\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-20T06:33:21.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Course\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Course\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwB8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T06:33:18.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\App.xaml",
+              "RelativeDocumentMoniker": "Course\\App.xaml",
+              "ToolTip": "C:\\Users\\10230902\\source\\repos\\Course\\Course\\App.xaml",
+              "RelativeToolTip": "Course\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-20T07:01:23.852Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

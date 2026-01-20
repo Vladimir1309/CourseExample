@@ -1,0 +1,48 @@
+﻿<Window x:Class="Course.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Course"
+        mc:Ignorable="d"
+        Title="MainWindow" MinHeight="450" MinWidth="800"
+        Background="#FFBCDAF5">
+    <Grid>
+        <StackPanel>
+        <TextBlock Text="Привет мир" 
+                   Width="auto" 
+                   Height="60"
+                   TextAlignment="Center"
+                   FontSize="25"
+                   x:Name="Output"/>
+        <Button Content="Нажми" 
+                Width="200" 
+                Height="60" 
+                VerticalAlignment="Top" 
+                FontSize="20" 
+                FontFamily="Comic Sans MS" 
+                Foreground="Blue" 
+                FontWeight="ExtraBold" 
+                Background="#FF6DEEFF"
+                Click="SayHello"
+                />
+        <!--<Button Width="200"
+                Height="60"
+                VerticalAlignment="Top"
+                Margin="200"
+                >
+            <Button.Background>
+                <ImageBrush ImageSource="/Resources/Images/71Gb8Sw5JZS.jpg"/>
+            </Button.Background>
+        </Button>-->
+            <TextBlock Text="Ваше имя:"
+                       TextAlignment="Center"
+                       FontSize="15"/>
+            <TextBox Width="200"
+                     FontSize="25"
+                     Padding="5"
+                     Margin="5"
+                     x:Name="NameField"/>
+        </StackPanel>
+    </Grid>
+</Window>
